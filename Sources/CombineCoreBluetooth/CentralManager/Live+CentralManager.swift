@@ -81,6 +81,7 @@ extension CentralManager.PeripheralConnectionOptions {
     dict[CBConnectPeripheralOptionNotifyOnDisconnectionKey] = notifyOnDisconnection
     dict[CBConnectPeripheralOptionNotifyOnNotificationKey] = notifyOnNotification
     dict[CBConnectPeripheralOptionStartDelayKey] = startDelay
+      dict[CBConnectPeripheralOptionEnableTransportBridgingKey] = enableTransportBridgingKey
     return dict
   }
 }

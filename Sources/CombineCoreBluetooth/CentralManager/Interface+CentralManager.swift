@@ -163,12 +163,15 @@ public struct CentralManager: Sendable {
     public var notifyOnNotification: Bool?
     /// The number of seconds for the system to wait before starting a connection.
     public var startDelay: TimeInterval?
+    // CBConnectPeripheralOptionEnableTransportBridgingKey
+    public var enableTransportBridgingKey: Bool?
     
-    public init(notifyOnConnection: Bool? = nil, notifyOnDisconnection: Bool? = nil, notifyOnNotification: Bool? = nil, startDelay: TimeInterval? = nil) {
+      public init(notifyOnConnection: Bool? = nil, notifyOnDisconnection: Bool? = nil, notifyOnNotification: Bool? = nil, startDelay: TimeInterval? = nil, enableTransportBridgingKey: Bool? = nil) {
       self.notifyOnConnection = notifyOnConnection
       self.notifyOnDisconnection = notifyOnDisconnection
       self.notifyOnNotification = notifyOnNotification
       self.startDelay = startDelay
+      self.enableTransportBridgingKey = enableTransportBridgingKey
     }
   }
   
